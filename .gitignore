@@ -1,10 +1,37 @@
-/.utmp
-/.vscode
-/.vs
-/Builds
-/Library
-/Logs
-/Temp
-/UserSettings
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Mm]emoryCaptures/
+
+# Visual Studio / Rider
+.vs/
 *.csproj
-*.json
+*.sln
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# Rider
+.idea/
+
+# Unity cache
+UserSettings/
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Crash reports
+sysinfo.txt
+
+# Addressables cache
+**/Assets/AddressableAssetsData/*/*.bin*
